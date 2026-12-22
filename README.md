@@ -1,6 +1,16 @@
 **English** | [Italiano](README.it.md)
 
-# SteamImporter
+<p align="center">
+  <img src="docs/readme/hero-en.svg" width="100%" alt="SteamImporter: add non-Steam apps and games to your Steam library">
+</p>
+
+<p align="center">
+  <img src="docs/readme/ticker.svg" width="100%" alt="Windows · PowerShell · Steam · Xbox / UWP · Epic · GOG · Battle.net · Ubisoft · SteamGridDB">
+</p>
+
+<p align="center">
+  <a href="https://github.com/TheBlackSide243/steamimporter/releases/latest"><img src="docs/readme/btn-download.svg" width="270" alt="Download"></a>
+</p>
 
 Add non-Steam apps and games to your Steam library — with icons, artwork and a
 proper undo. Windows only, no installation, single portable executable.
@@ -121,3 +131,8 @@ file names (`crc32(exe + name) | 0x80000000`), and drops the images into
 
 MIT — see [LICENSE](LICENSE).
 
+<p align="center"><img src="docs/readme/footer.svg" width="100%" alt=""></p>
+
+<p align="center">
+  <sub>More of my apps: <a href="https://github.com/TheBlackSide243"><b>github.com/TheBlackSide243</b></a> · <a href="https://link.tbsgaming.win">link.tbsgaming.win</a></sub>
+</p>

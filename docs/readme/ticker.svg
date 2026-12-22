@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 50" width="1200" height="50" role="img" aria-label="WINDOWS · POWERSHELL · STEAM · XBOX / UWP · EPIC · GOG · BATTLE.NET · UBISOFT · STEAMGRIDDB">
+<defs>
+<linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".12" stop-color="#fff"/><stop offset=".88" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="mk"><rect width="1200" height="50" fill="url(#m)"/></mask>
+<g id="seq" font-family="ui-monospace,'SF Mono','Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="17" fill="#aeb6d6" letter-spacing="1"><text x="0.0" y="31" textLength="86.8" lengthAdjust="spacingAndGlyphs">WINDOWS</text><path d="M109.8 20l5 5l-5 5l-5 -5z" fill="#66C0F4"/><text x="132.8" y="31" textLength="124.0" lengthAdjust="spacingAndGlyphs">POWERSHELL</text><path d="M279.8 20l5 5l-5 5l-5 -5z" fill="#9B8CFF"/><text x="302.8" y="31" textLength="62.0" lengthAdjust="spacingAndGlyphs">STEAM</text><path d="M387.8 20l5 5l-5 5l-5 -5z" fill="#66C0F4"/><text x="410.8" y="31" textLength="124.0" lengthAdjust="spacingAndGlyphs">XBOX / UWP</text><path d="M557.8 20l5 5l-5 5l-5 -5z" fill="#9B8CFF"/><text x="580.8" y="31" textLength="49.6" lengthAdjust="spacingAndGlyphs">EPIC</text><path d="M653.4 20l5 5l-5 5l-5 -5z" fill="#66C0F4"/><text x="676.4" y="31" textLength="37.2" lengthAdjust="spacingAndGlyphs">GOG</text><path d="M736.6 20l5 5l-5 5l-5 -5z" fill="#9B8CFF"/><text x="759.6" y="31" textLength="124.0" lengthAdjust="spacingAndGlyphs">BATTLE.NET</text><path d="M906.6 20l5 5l-5 5l-5 -5z" fill="#66C0F4"/><text x="929.6" y="31" textLength="86.8" lengthAdjust="spacingAndGlyphs">UBISOFT</text><path d="M1039.4 20l5 5l-5 5l-5 -5z" fill="#9B8CFF"/><text x="1062.4" y="31" textLength="136.4" lengthAdjust="spacingAndGlyphs">STEAMGRIDDB</text><path d="M1221.8 20l5 5l-5 5l-5 -5z" fill="#66C0F4"/></g>
+</defs>
+<rect width="1200" height="50" rx="14" fill="#0a0b18"/>
+<rect x=".75" y=".75" width="1198.5" height="48.5" rx="13.5" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="1.5"/>
+<g mask="url(#mk)"><g>
+<use href="#seq" x="0.0"/><use href="#seq" x="1244.8"/>
+<animateTransform attributeName="transform" type="translate" from="0 0" to="-1244.8 0" dur="20s" repeatCount="indefinite"/>
+</g></g>
+</svg>
